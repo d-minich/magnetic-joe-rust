@@ -1,0 +1,20 @@
+[package]
+name = "magnetic-joe-rust"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+ash = "0.37.3"
+cpal = "0.16.0"
+env_logger = "0.10.0"
+glfw = { version = "0.54.0", features = ["vulkan"] }
+hound = "3.5.1"
+image = "0.25.6"
+lazy_static = "1.5.0"
+log = "0.4.20"
+glm = { package = "nalgebra-glm", version = "0.18.0" }
+rand = "0.8.5"
+samplerate = "0.2.4"
+serde = { version = "1.0.197", features = ["derive"] }
+serde_json = "1.0.128"
+tempfile = "3.19.1"
